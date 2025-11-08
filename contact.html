@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Portfolio of a software developer specializing in React and Python. Showcasing projects, technical skills, and achievements in Full stack development and web development.">
+        <meta name="keywords" content="software developer, portfolio, React, Python, coding projects, Full stack development">
+        <meta name="author" content="Venkateswararao">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Venky - Portfolio</title>
+        <link rel="stylesheet" href="./contact.css">
+        <link rel="icon" type="image/x-icon" href="./assets/site-logo.png">
+        <link href='https://unpkg.com/boxicons/css/boxicons.min.css' rel='stylesheet'>
+    </head>
+    <body>
+        <!-- Header Section -->
+        <header class="head-container"> <!--container-->
+            <div class="page-header">
+                <div class="logo">
+                    <a href="./index.html">VENKY</a>
+                </div>
+                <button class="menu-toggle">&#9776;</button>
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./about.html">About</a></li>
+                    <!-- <li><a href="./skills.html">Skills</a></li> -->
+                    <li><a href="./experience.html">Experience</a></li>
+                    <li><a href="./projects.html">Projects</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                    <button class="close-sidebar">&times;</button>
+                </ul>
+
+                <!-- <label class="mode">
+                    <input type="checkbox" id="darkbtn">
+                    <i class='bx bxs-moon'></i>
+                </label> -->
+            </div>
+            
+        </header>
+
+        <section id="contact" class="head-container">
+            <div class="contact-content visible">
+                <div class="contact-header">
+                    <h1><span>Let's Work Together</span></h1>
+                </div>
+                <p class="contact-subtitle">
+                Actively seeking new opportunities as a&nbsp;
+                <span class="rotating-role">Software Developer</span>
+                . Let's discuss how I can contribute to your team.
+                </p>
+                
+                <div class="contact-grid">
+                    <!-- Contact Info -->
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <div class="contact-methods">
+
+                        <div class="contact-item">
+                            <a href="mailto:venkysss47@gmail.com" onclick="copyToClipboard(event, 'venkysss47@gmail.com', 'Email')">
+                            <i class='bx bx-envelope'></i>
+                            <span>venkysss47@gmail.com</span>
+                            <i class='bx bx-copy copy-icon'></i>
+                            </a>
+                        </div>
+
+                        <div class="contact-item">
+                            <a href="tel:+919010105008" onclick="copyToClipboard(event, '+919010105008', 'Phone')">
+                            <i class='bx bx-phone'></i>
+                            <span>+91 9010105008</span>
+                            <i class='bx bx-copy copy-icon'></i>
+                            </a>
+                        </div>
+
+                        <div class="contact-item">
+                            <a href="https://github.com/venky-1710" target="_blank" rel="noopener noreferrer">
+                            <i class='bx bxl-github'></i>
+                            <span>GitHub Portfolio</span>
+                            <i class='bx bx-link-external'></i>
+                            </a>
+                        </div>
+
+                        <div class="contact-item">
+                            <a href="https://linkedin.com/in/venky1710" target="_blank" rel="noopener noreferrer">
+                            <i class='bx bxl-linkedin'></i>
+                            <span>LinkedIn Profile</span>
+                            <i class='bx bx-link-external'></i>
+                            </a>
+                        </div>
+
+                        </div>
+
+                        <div class="availability-status">
+                        <div class="status-indicator">
+                            <span class="status-dot available"></span>
+                            <span>Available for immediate start</span>
+                        </div>
+                        </div>
+
+                        <div class="job-preferences">
+                        <h4>Preferred Opportunities:</h4>
+                        <div class="preference-tags">
+                            <span class="tag full-time">
+                            <i class='bx bx-briefcase'></i>
+                            Full-time
+                            </span>
+                            <span class="tag remote">
+                            <i class='bx bx-home'></i>
+                            Remote
+                            </span>
+                            <span class="tag hybrid">
+                            <i class='bx bx-buildings'></i>
+                            Hybrid
+                            </span>
+                            <span class="tag contract">
+                            <i class='bx bx-file-blank'></i>
+                            Contract
+                            </span>
+                        </div>
+                        <div class="salary-expectation">
+                            <span><i class='bx bx-dollar-circle'></i> Competitive salary expected</span>
+                        </div>
+                        </div>
+
+                        <div class="contact-actions">
+                        <div class="contact-btn download-btn" onclick="downloadResume()">
+                            <button>
+                            <i class='bx bx-download'></i>
+                            Download Resume
+                            </button>
+                        </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form">
+                        <h3>Let's connect</h3>
+                        <p class="form-intro">
+                        Interested in hiring me? Send a message and I'll get back to you within 24 hours.
+                        </p>
+
+                        <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <input 
+                            type="text" 
+                            name="name" 
+                            placeholder="Your Name*" 
+                            required 
+                            autocomplete="name"
+                            id="nameInput"
+                            />
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <input 
+                            type="email" 
+                            name="email" 
+                            placeholder="Your Email*" 
+                            required 
+                            autocomplete="email"
+                            id="emailInput"
+                            />
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea 
+                            name="message" 
+                            placeholder="Tell me about the position or project. Include role details, tech stack, and timeline*" 
+                            required
+                            maxlength="1000"
+                            id="messageInput"
+                            ></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <input type="hidden" name="to_email" value="venkysss47@gmail.com" />
+
+                        <div class="contact-btn" id="submitBtnWrapper">
+                            <button type="submit" id="submitBtn" disabled>
+                            <i class='bx bx-send'></i>
+                            Send Message
+                            </button>
+                        </div>
+                        </form>
+
+                        <div class="form-footer">
+                        <p>
+                            <i class='bx bx-shield-check'></i>
+                            Your information is secure and will never be shared.
+                        </p>
+                        <p class="response-time">
+                            <i class='bx bx-time'></i>
+                            Typical response time: Within 24 hours
+                        </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <script src="./script.js"></script>
+    </body>
+</html>

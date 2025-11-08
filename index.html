@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Portfolio of a software developer specializing in React and Python. Showcasing projects, technical skills, and achievements in Full stack development and web development.">
+        <meta name="keywords" content="software developer, portfolio, React, Python, coding projects, Full stack development">
+        <meta name="author" content="Venkateswararao">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Venky - Portfolio</title>
+        <link rel="stylesheet" href="./style.css">
+        <link rel="icon" type="image/x-icon" href="./assets/site-logo.png">
+        <link href='https://unpkg.com/boxicons/css/boxicons.min.css' rel='stylesheet'>
+    </head>
+    <body>
+        <!-- Header Section -->
+        <header class="head-container"> <!--container-->
+            <div class="page-header">
+                <div class="logo">
+                    <a href="#">VENKY</a>
+                </div>
+                <button class="menu-toggle">&#9776;</button>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="./about.html">About</a></li>
+                    <!-- <li><a href="./skills.html">Skills</a></li> -->
+                    <li><a href="./experience.html">Experience</a></li>
+                    <li><a href="./projects.html">Projects</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                    <button class="close-sidebar">&times;</button>
+                </ul>
+
+                <!-- <label class="mode">
+                    <input type="checkbox" id="darkbtn">
+                    <i class='bx bxs-moon'></i>
+                </label> -->
+            </div>
+            
+        </header>
+
+        <!-- Home Section -->
+        <section id="home" class="head-container">
+            <div class="detail">
+                <h1>Hi, I'm <br><span>VenkateswaraRao</span></h1>
+                <h3>Frontend Developer</h3>
+                <p>As a passionate Frontend Developer, I specialize in building dynamic and responsive web applications using React, HTML, CSS, and JavaScript. With expertise in the MERN stack (MongoDB, Express.js, React, Node.js), I create seamless and efficient full-stack solutions. My commitment to continuous learning and innovation drives me to stay updated with the latest web development trends and best practices.</p>
+                <div class="social">
+                    <a href="https://www.linkedin.com/in/venky1710" style="--socialAni:1" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://wa.me/+919010105008" style="--socialAni:2" target="_blank"><i class='bx bxl-whatsapp'></i></a>
+                    <a href="https://www.instagram.com/venky_1710/" style="--socialAni:3" target="_blank"><i class='bx bxl-instagram'></i></a>
+                    <a href="https://www.facebook.com/venky1710/" style="--socialAni:4" target="_blank"><i class='bx bxl-facebook-circle'></i></a>
+                    <a href="https://github.com/venky-1710" style="--socialAni:5" target="_blank"><i class='bx bxl-github'></i></a>
+                </div>
+                <div class="btn">
+                    <button onclick="window.location.href = '#contact'">Contact Me</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="head-container">
+            <div class="about-content">
+                <div class="about-left">
+                    <div class="about-img">
+                        <img src="./assets/about/venky.png" alt="Venky" class="img-w">
+                    </div>
+                </div>
+                <div class="about-right">
+                    <div class="about-right-content">
+                        <h1><span>About Me</span></h1>
+                        <p>Pursued a Bachelor's degree in Computer Science with a specialization in Artificial Intelligence, reflecting a keen interest in cutting-edge technology and its transformative applications. Acquired a comprehensive understanding of AI fundamentals, machine learning algorithms, deep learning architectures, and natural language processing techniques.</p>
+                        <p>Engaged in hands-on projects that involved developing AI-driven solutions, honing teamwork and project management skills. Gained a solid foundation in computer science principles while immersing in the dynamic realm of AI innovation.</p>
+                        <div class="btn" onclick="window.open('./img/venkat_resume-1.pdf', '_blank')">
+                            <button>Download CV</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="head-container">
+            <div class="education-content visible">
+                <h1>
+                    <span>My Education</span>
+                </h1>
+                
+                <div class="education-timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item visible">
+                        <div class="timeline-content">
+                            <div class="education-icon">
+                                <i class='bx bxs-graduation'></i>
+                            </div>
+                            <h3>Bachelor Of Technology (B.Tech)</h3>
+                            <h4>KIET - Korangi</h4>
+                            <p class="period">2021-2025</p>
+                            <p class="description">Aspiring AI engineer pursuing B.Tech in Computer Science and Engineering with AI specialization at KIET College.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item visible">
+                        <div class="timeline-content">
+                            <div class="education-icon">
+                                <i class='bx bxs-graduation'></i>
+                            </div>
+                            <h3>Higher Secondary Education(M.P.C)</h3>
+                            <h4>Sri Chaitanya - Kakinada</h4>
+                            <p class="period">2019 - 2021</p>
+                            <p class="description">I completed my intermediate education at Sri Chaitanya College, where I specialized in the M.P.C (Mathematics, Physics, and Chemistry) branch.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item visible">
+                        <div class="timeline-content">
+                            <div class="education-icon">
+                                <i class='bx bxs-graduation'></i>
+                            </div>
+                            <h3>Secondary Education</h3>
+                            <h4>CAMP - Ramachandrapuram</h4>
+                            <p class="period">2018-2019</p>
+                            <p class="description">I completed my secondary education (S.S.C) at Costal Andhra Medium Public School, graduating in 2019</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="head-container">
+            <br><br>
+            <div class="skills-content">
+                <h1><span>Skills</span></h1>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <h3>Programming Languages</h3>
+                        <p>Python, JavaScript, C Programming</p>
+                    </div>
+                    <div class="skill-item">
+                        <h3>Frontend Development</h3>
+                        <p>React.js, HTML, CSS</p>
+                    </div>
+                    <div class="skill-item">
+                        <h3>Backend Development</h3>
+                        <p>Flask, Fast API, Node.js, Express.js</p>
+                    </div>
+                    <div class="skill-item">
+                        <h3>Database Management</h3>
+                        <p>MongoDB</p>
+                    </div>
+                    <div class="skill-item">
+                        <h3>Tools & Others</h3>
+                        <p>Git, Version controls, Docker, Jupyter-Notebook </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="head-container">
+            <div class="education-content visible">
+                <h1>
+                    <span>My Experience</span>
+                </h1>
+                
+                <div class="education-timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item visible">
+                        <div class="timeline-content">
+                            <div class="education-icon">
+                                <i class='bx bxs-graduation'></i>
+                            </div>
+                            <h3>Web Development Intern</h3>
+                            <h4>IIIT Hyderabad</h4>
+                            <p class="period">Aug 2024 - April 2025</p>
+                            <p class="description">Worked on a web development project using MERN stack technologies. Led front-end and back-end development, built RESTful APIs, and collaborated with IIIT Hyderabad teams to deliver a scalable and user-friendly web application."</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item visible">
+                        <div class="timeline-content">
+                            <div class="education-icon">
+                                <i class='bx bxs-graduation'></i>
+                            </div>
+                            <h3>Summer Internship</h3>
+                            <h4>IIIT Hyderabad</h4>
+                            <p class="period">Aug 2023 - Sept 2024</p>
+                            <p class="description">Developed a scalable web application using Python Flask, HTML, and CSS. Focused on building a responsive UI, integrating backend APIs, and ensuring performance and scalability. Gained hands-on experience in full-stack development and deploying real-world solutions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="head-container">
+            <div class="projects-content">
+                <h1><span>My Projects</span></h1>
+                <div class="projects-grid">
+                    <div class="project-item">
+                        <img src="./assets/img/diwali greetings.png" alt="Diwali Greetings">
+                        <div class="project-info">
+                            <h3>Diwali Greetings</h3>
+                            <p><h4>Description: </h4>A vibrant and interactive React application for Diwali greetings. Features customizable templates, glowing animations, and options to send or share wishes. Celebrate the festival of lights with joy and personalization!</p>
+                            <a href="https://diwali-wishes-template.vercel.app/" class="project-link" target="_blank">Live Demo</a>
+                        </div>
+                    </div>
+                    <div class="project-item">
+                        <img src="./assets/img/note-taking-app-img.jpg" alt="Note-Taking-App">
+                        <div class="project-info">
+                            <h3>Full-Stack Note-Taking App</h3>
+                            <p><h4>Description: </h4>A full-stack web application that allows users to create, manage, and securely store personal notes. Built with React for the frontend and Flask for the backend, this project showcases my ability to develop end-to-end solutions.</p>
+                            <a href="https://note-taking-app80.netlify.app/login" class="project-link">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-item">
+                        <img src="./assets/img/todos.jpg" alt="Note-Taking-App">
+                        <div class="project-info">
+                            <h3>Todo List</h3>
+                            <p><h4>Description: </h4>Developed a dynamic Todo List application using Flask and Python. This web-based tool allows users to create, manage, and track their tasks efficiently. Key features include adding new todos, marking tasks as complete, and deleting items. The project demonstrates proficiency in backend development with Flask, frontend integration using HTML templates, and basic CRUD operations.</p>
+                            <a href="https://todo-list-omega-sepia-49.vercel.app/" class="project-link">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-item">
+                        <img src="./assets/img/phonebook.png" alt="PhoneBook Potrait">
+                        <div class="project-info">
+                            <h3>PhoneBook-MERN Stack</h3>
+                            <p><h4>Description:</h4>
+                                PhoneKeeper is a sleek and efficient contact management application built using the MERN (MongoDB, Express.js, React, Node.js) stack. This full-stack web application offers users a seamless experience for storing, retrieving, updating, and deleting contact information.</p>
+                            <a href="https://github.com/venky-1710/PhoneBook-MERN-Stack.git" class="project-link" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-item">
+                        <img src="./assets/img/stress level predection.png" alt="Stress Level Predection Potrait">
+                        <div class="project-info">
+                            <h3>AI-Powered Stress Level Predictor</h3>
+                            <p><h4>Description: </h4>Stress Level Predictor is an innovative web application that utilizes machine learning to predict an individual's stress level based on various personal and environmental factors. Built with Python, Flask, and scikit-learn, this tool employs a Decision Tree Classifier to analyze user inputs and provide accurate stress level assessments.</p>
+                            <a href="https://github.com/venky-1710/stress-level-predection.git" class="project-link" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-item">
+                        <video width="100%" height="100%" autoplay loop muted>
+                        <source src="./assets/img/cov-dashboard.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                        </video>
+                        <div class="project-info">
+                        <h3>COVID-Dashboard</h3>
+                        <p><h4>Description: </h4>A responsive React-based COVID-19 dashboard offering real-time data visualization. Features interactive charts and graphs for cases,recoveries, and deaths. Designed for intuitive user experience, providing easy-to-understand pandemic statistics and updates.</p>
+                        <a href="https://github.com/venky-1710/cov-dashboard.git" class="project-link" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                    
+                    <!-- <div class="project-item">
+                        <img src="project5.jpg" alt="Project 5">
+                        <div class="project-info">
+                            <h3>Task Manager</h3>
+                            <p>Efficient task organizing app with user authentication.</p>
+                            <a href="#" class="project-link">View Project</a>
+                        </div>
+                    </div> -->
+                    <!-- <div class="project-item">
+                        <img src="project6.jpg" alt="Project 6">
+                        <div class="project-info">
+                            <h3>Portfolio Website</h3>
+                            <p>Responsive personal portfolio showcasing projects.</p>
+                            <a href="#" class="project-link">View Project</a>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="head-container">
+            <div class="contact-content visible">
+                <div class="contact-header">
+                    <h1><span>Let's Work Together</span></h1>
+                </div>
+                <p class="contact-subtitle">
+                Actively seeking new opportunities as a&nbsp;
+                <span class="rotating-role">Software Developer</span>
+                . Let's discuss how I can contribute to your team.
+                </p>
+                
+                <div class="contact-grid">
+                    <!-- Contact Info -->
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <div class="contact-methods">
+
+                        <div class="contact-item">
+                            <a href="mailto:venkysss47@gmail.com" onclick="copyToClipboard(event, 'venkysss47@gmail.com', 'Email')">
+                            <i class='bx bx-envelope'></i>
+                            <span>venkysss47@gmail.com</span>
+                            <i class='bx bx-copy copy-icon'></i>
+                            </a>
+                        </div>
+
+                        <div class="contact-item">
+                            <a href="tel:+919010105008" onclick="copyToClipboard(event, '+919010105008', 'Phone')">
+                            <i class='bx bx-phone'></i>
+                            <span>+91 9010105008</span>
+                            <i class='bx bx-copy copy-icon'></i>
+                            </a>
+                        </div>
+
+                        <div class="contact-item">
+                            <a href="https://github.com/venky-1710" target="_blank" rel="noopener noreferrer">
+                            <i class='bx bxl-github'></i>
+                            <span>GitHub Portfolio</span>
+                            <i class='bx bx-link-external'></i>
+                            </a>
+                        </div>
+
+                        <div class="contact-item">
+                            <a href="https://linkedin.com/in/venky1710" target="_blank" rel="noopener noreferrer">
+                            <i class='bx bxl-linkedin'></i>
+                            <span>LinkedIn Profile</span>
+                            <i class='bx bx-link-external'></i>
+                            </a>
+                        </div>
+
+                        </div>
+
+                        <div class="availability-status">
+                        <div class="status-indicator">
+                            <span class="status-dot available"></span>
+                            <span>Available for immediate start</span>
+                        </div>
+                        </div>
+
+                        <div class="job-preferences">
+                        <h4>Preferred Opportunities:</h4>
+                        <div class="preference-tags">
+                            <span class="tag full-time">
+                            <i class='bx bx-briefcase'></i>
+                            Full-time
+                            </span>
+                            <span class="tag remote">
+                            <i class='bx bx-home'></i>
+                            Remote
+                            </span>
+                            <span class="tag hybrid">
+                            <i class='bx bx-buildings'></i>
+                            Hybrid
+                            </span>
+                            <span class="tag contract">
+                            <i class='bx bx-file-blank'></i>
+                            Contract
+                            </span>
+                        </div>
+                        <div class="salary-expectation">
+                            <span><i class='bx bx-dollar-circle'></i> Competitive salary expected</span>
+                        </div>
+                        </div>
+
+                        <div class="contact-actions">
+                        <div class="contact-btn download-btn" onclick="downloadResume()">
+                            <button>
+                            <i class='bx bx-download'></i>
+                            Download Resume
+                            </button>
+                        </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form">
+                        <h3>Let's connect</h3>
+                        <p class="form-intro">
+                        Interested in hiring me? Send a message and I'll get back to you within 24 hours.
+                        </p>
+
+                        <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <input 
+                            type="text" 
+                            name="name" 
+                            placeholder="Your Name*" 
+                            required 
+                            autocomplete="name"
+                            id="nameInput"
+                            />
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <input 
+                            type="email" 
+                            name="email" 
+                            placeholder="Your Email*" 
+                            required 
+                            autocomplete="email"
+                            id="emailInput"
+                            />
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea 
+                            name="message" 
+                            placeholder="Tell me about the position or project. Include role details, tech stack, and timeline*" 
+                            required
+                            maxlength="1000"
+                            id="messageInput"
+                            ></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <input type="hidden" name="to_email" value="venkysss47@gmail.com" />
+
+                        <div class="contact-btn" id="submitBtnWrapper">
+                            <button type="submit" id="submitBtn" disabled>
+                            <i class='bx bx-send'></i>
+                            Send Message
+                            </button>
+                        </div>
+                        </form>
+
+                        <div class="form-footer">
+                        <p>
+                            <i class='bx bx-shield-check'></i>
+                            Your information is secure and will never be shared.
+                        </p>
+                        <p class="response-time">
+                            <i class='bx bx-time'></i>
+                            Typical response time: Within 24 hours
+                        </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <footer style="padding-right: 20px; text-align: center; color: rgb(75, 74, 74);">
+            <div style="padding: 10px;"><p>&copy; 2025 Venky. All rights reserved.</p></div>
+        </footer>
+        <script src="./script.js"></script>
+    </body>
+</html>
